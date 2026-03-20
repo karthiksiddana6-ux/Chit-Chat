@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/Chit-Chat/static/css/main.5741339c.css",
+    "main.js": "/Chit-Chat/static/js/main.a338c1f4.js",
+    "static/js/453.af205ec6.chunk.js": "/Chit-Chat/static/js/453.af205ec6.chunk.js",
+    "index.html": "/Chit-Chat/index.html",
+    "main.5741339c.css.map": "/Chit-Chat/static/css/main.5741339c.css.map",
+    "main.a338c1f4.js.map": "/Chit-Chat/static/js/main.a338c1f4.js.map",
+    "453.af205ec6.chunk.js.map": "/Chit-Chat/static/js/453.af205ec6.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.5741339c.css",
+    "static/js/main.a338c1f4.js"
+  ]
+}
