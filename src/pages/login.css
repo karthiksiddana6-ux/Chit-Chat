@@ -1,0 +1,120 @@
+/* Full page */
+.login-container {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #eef2f5;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Main split box */
+.login-box {
+  display: flex;
+  width: 900px;
+  height: 520px;
+  border-radius: 18px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.15);
+  background: white;
+}
+
+/* LEFT PANEL — Exact green gradient style */
+.login-left {
+  flex: 1;
+  background: linear-gradient(135deg, #34c759, #2ecc71);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  color: white;
+  padding: 40px;
+  text-align: center;
+}
+
+.login-left h1 {
+  font-size: 34px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.login-left p {
+  font-size: 16px;
+  opacity: 0.9;
+}
+
+.chat-icon {
+  font-size: 70px;
+  margin-top: 25px;
+}
+
+/* RIGHT PANEL */
+.login-right {
+  flex: 1;
+  padding: 60px 70px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 30px;
+  color: #2e2e2e;
+}
+
+/* Form layout */
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+
+/* Inputs */
+.login-form input {
+  padding: 14px;
+  border-radius: 8px;
+  border: 1px solid #dcdcdc;
+  font-size: 14px;
+  transition: 0.2s ease;
+}
+
+.login-form input:focus {
+  border-color: #2ecc71;
+  outline: none;
+  box-shadow: 0 0 6px rgba(46, 204, 113, 0.3);
+}
+
+/* Login Button */
+.login-btn {
+  padding: 14px;
+  border-radius: 8px;
+  border: none;
+  background: #2ecc71;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.login-btn:hover {
+  background: #27ae60;
+}
+
+/* Register link */
+.register-text {
+  margin-top: 25px;
+  font-size: 14px;
+  color: #555;
+}
+
+.register-text span {
+  color: #2ecc71;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.register-text span:hover {
+  text-decoration: underline;
+}
